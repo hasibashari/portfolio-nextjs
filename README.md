@@ -1,11 +1,3 @@
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-# portfolio-nextjs
-=======
->>>>>>> f113b66 (Resolve merge conflict)
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
-
 ## Getting Started
 
 First, run the development server:
@@ -42,5 +34,6 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 <<<<<<< HEAD
 =======
->>>>>>> 8840a67 (Initial commit)
->>>>>>> f113b66 (Resolve merge conflict)
+
+> > > > > > > 8840a67 (Initial commit)
+> > > > > > > f113b66 (Resolve merge conflict)
